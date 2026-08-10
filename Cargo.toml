@@ -1,0 +1,23 @@
+[package]
+name = "trail-doctor"
+version = "0.1.0"
+edition = "2021"
+description = "Cheap, fast CloudTrail anomaly hunter – flags risky IAM, logging tampering, and suspicious IPs without a SIEM"
+license = "MIT"
+repository = "https://github.com/hawakall/trail-doctor"
+keywords = ["aws", "cloudtrail", "security", "cloud-security", "iam"]
+categories = ["command-line-utilities"]
+readme = "README.md"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+chrono = { version = "0.4", features = ["serde"] }
+colored = "2.1"
+anyhow = "1.0"
+tabled = "0.16"
+ipnet = "2.10"
+
+[dev-dependencies]
+tempfile = "3.10"
